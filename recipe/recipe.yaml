@@ -21,11 +21,11 @@ requirements:
   host:
     - pip
     - python ${{ python_min }}.*
-    - uv-build >=0.12.0,<0.13.0
+    - uv-build >=0.14.0,<0.15.0
   run:
     - django
     - python >=${{ python_min }}
-    - typing_extensions
+    - typing_extensions >=4.6.0
 
 tests:
   - python:
